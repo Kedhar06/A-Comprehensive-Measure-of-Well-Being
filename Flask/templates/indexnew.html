@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>A Comprehensive Measure of Well-Being</h1>
+
+<form action="/predict" method="POST">
+
+<label>Country Code</label>
+<input type="number" name="Country" required>
+
+<label>Life Expectancy</label>
+<input type="number" step="any" name="Life Expectancy" required>
+
+<label>Expected Years of Schooling</label>
+<input type="number" step="any" name="Expected Years" required>
+
+<label>Mean Years of Schooling</label>
+<input type="number" step="any" name="Mean Years" required>
+
+<label>Gross National Income</label>
+<input type="number" step="any" name="GNI" required>
+
+<br><br>
+
+<input type="submit" value="Predict">
+
+</form>
+
+</div>
+
+</body>
+</html>
